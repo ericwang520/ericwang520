@@ -11,10 +11,10 @@
 
 Hi, I'm Eric.
 
-I'm a full-stack engineer currently building startups in San Francisco.  
+Co-Founder & CTO @ Olvia.ai (YC W27)
 At 18, I chose to leave school and focus fully on creating products, learning fast, and pushing ideas into the real world.
 
-I'm currently living at [Formosa House](https://davidday.tw/residency/), where I'm surrounded by builders, founders, and people pushing ambitious ideas forward.
+I'm currently living at [Formosa Founders House](https://formosafounders.com), where I'm surrounded by builders, founders, and people pushing ambitious ideas forward.
 
 I enjoy turning concepts into working products — from frontend interfaces and backend systems to cloud infrastructure and mobile development.  
 For me, engineering is not just about writing code, but about building things that people genuinely want to use.
