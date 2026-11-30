@@ -1,8 +1,8 @@
 <h1 align="center">Eric Wang</h1>
-<h3 align="center">Full-Stack Engineer · Product Builder · Founder</h3>
+<h3 align="center">Founder · Full-Stack Engineer · Product Builder</h3>
 
 <p align="center">
-  <i>18 years old, building in San Francisco.</i>
+  <i>19 years old, building in San Francisco.</i>
 </p>
 
 ---
